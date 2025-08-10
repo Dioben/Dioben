@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi, I'm @Dioben ❗
+
+- I'm a backend-focused software engineer
+- Currently looking into React Native to shake things up a bit
+- Most familiar with Typescript, Python, and Java, but interested in learning Go/Rust/Kotlin at a professional level
+- Videogame enthusiast, mostly playing single player narrative experiences under 30 hours these days
 
 <!--
 **Dioben/Dioben** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
